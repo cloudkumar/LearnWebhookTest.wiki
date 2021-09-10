@@ -1,1 +1,1 @@
-AZ 104 in this week. this sprint complete exam. i am super and great
+AZ 104 in this week. this sprint complete exam. i am super and great. my hands-on is real hands on
