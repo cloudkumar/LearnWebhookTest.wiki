@@ -1,1 +1,1 @@
-AZ 104 in this week. this sprint complete exam. i am super and great. my hands-on is real hands on. case issue
+AZ 104 in this week. this sprint complete exam. i am super and great. my hands-on is real hands on. case issue. I AM EXTRA ordinary
